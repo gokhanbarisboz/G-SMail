@@ -43,14 +43,14 @@ Son sürümü kuran kullanıcılar sohbet özelliğini kullanabilir. Mesajların
 
 ## Hangi paketi indirmeliyim?
 
-Güncel sürüm: **1.2.99**. Dosyalar [sürüm sayfasında](https://github.com/gokhanbarisboz/G-SMail/releases/latest) bulunur.
+Güncel sürüm: **1.2.112**. Dosyalar [sürüm sayfasında](https://github.com/gokhanbarisboz/G-SMail/releases/latest) bulunur.
 
 | Platform | Dosya | Kullanım |
 |---|---|---|
 | Windows 64 bit | `G-SMail-Setup.exe` | **Önerilen.** Kurulum ve mevcut sürümün üzerine güncelleme. |
 | Windows 64 bit | `G-SMail-Portable.exe` | Tek dosyadan kurulumsuz açılış. |
-| Linux 64 bit · önizleme | `G-SMail-1.2.99-linux-amd64.deb` | Ubuntu, Linux Mint, Debian ve Pardus için paket kurulumu. |
-| Linux 64 bit · önizleme | `G-SMail-1.2.99-linux-x64.tar.gz` | Arşivi çıkarıp `G-SMail/Baslat.sh` ile açın. |
+| Linux 64 bit · önizleme | `G-SMail-1.2.112-linux-amd64.deb` | Ubuntu, Linux Mint, Debian ve Pardus için paket kurulumu. |
+| Linux 64 bit · önizleme | `G-SMail-1.2.112-linux-x64.tar.gz` | Arşivi çıkarıp `G-SMail/Baslat.sh` ile açın. |
 
 Linux paketlerinin içeriği ve bütünlüğü doğrulandı; gerçek Linux masaüstünde kurulum/çalışma testi henüz yapılmadı. [Kurulum ayrıntıları →](docs/KURULUM.md)
 
@@ -60,13 +60,14 @@ Gmail / Google Workspace, Outlook / Microsoft 365, Yahoo, iCloud ve standart IMA
 
 Bağlantı yöntemi, uygulama şifresi ve yönetici izinleri sağlayıcıya göre değişir. Her sağlayıcının bütün servislerinin eksiksiz entegrasyonu vaat edilmez. [Hesap ve yapay zekâ rehberi →](docs/HESAPLAR-VE-YAPAY-ZEKA.md)
 
-## 1.2.99 ile gelenler
+## 1.2.112 ile gelenler
 
-- İleti listesinde uzun bağlantılar ve görsel adresleri yerine okunabilir özetler gösterilir. Yalnızca bağlantı içeren iletilerde alan adı görünür.
-- Klasör ve ileti listesi genişlikleri dengelendi. Daha önce kaydettiğiniz panel genişlikleri korunur.
-- İçeriği ve ekleri yenile düğmesine okuma panelinin sağ üstünden ulaşabilirsiniz.
-- Alt çubuktaki işlem durumuna tıklayarak ayrıntıları ve devam eden işlemleri görüntüleyebilirsiniz.
-- Sohbet Balonu, takvim, kişiler ve görevler aynı çalışma alanında. Sohbet için tüm kullanıcıların güncel sürümü kurması gerekir.
+- Biçim boyacısı ile bir metnin yazı biçimini başka metne uygulayın.
+- Yazma ayarlarından kendi metin kısayollarınızı ekleyin, düzenleyin veya silin. Kısayollar boşluk ya da Enter tuşuyla açılır ve yeniden başlatmada korunur.
+- İsteğe bağlı boşluk ve noktalama düzenlemelerini tek adımda geri alın.
+- Yaygın sözcüklerde ters büyük/küçük harf kullanımı düzeltilir; kurum adları ve kısaltmalar korunur. Otomatik düzeltmeyi Yazma ayarlarından kapatabilirsiniz.
+- Yapıştırılan metinler, imzalar ve alıntılar otomatik olarak yeniden yazılmaz. Mevcut hesap ve posta verileriniz korunur.
+- Windows kurulum sürümü güncellemeyi arka planda indirir ve uygulamadan tamamen çıktığınızda kurar. Otomatik güncelleme yayını süresizdir. Portable ve Linux paketleri elle güncellenir.
 
 ## Bir kahveyle destek olmak ister misiniz?
 
