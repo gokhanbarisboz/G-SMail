@@ -13,6 +13,10 @@
 
 Yeni sürümü eskisini elle kaldırmadan kurabilirsiniz. Mevcut kullanıcı profilindeki hesaplar ve postalar korunur. Önemli geçişlerden önce **Ayarlar → Yedekleme** bölümünden yedek alabilirsiniz.
 
+### Otomatik güncelleme
+
+Windows kurulum sürümünde yeni paket arka planda indirilir ve uygulamadan tamamen çıktığınızda kurulur. Hakkında bölümünden otomatik güncellemeyi kapatabilirsiniz. 1.2.103 ve önceki sürümler bir kez elle kurulmalıdır. Süresiz güncelleme yayını, yayıncı imzası ve dosya doğrulamasıyla korunur.
+
 ### Kurulumsuz kullanım
 
 - **Tek dosya:** `G-SMail-Portable.exe` dosyasını açın.
@@ -25,21 +29,21 @@ Hedef dağıtımlar Ubuntu, Linux Mint, Debian ve Pardus’un güncel 64 bit mas
 
 ### DEB paketi — önerilen
 
-1. `G-SMail-1.2.99-linux-amd64.deb` dosyasını indirin.
+1. `G-SMail-1.2.112-linux-amd64.deb` dosyasını indirin.
 2. Dağıtımınızın Paket Kurucu uygulamasıyla açın.
 3. Uygulama menüsünden **G-SMAİL**’i başlatın.
 
 Terminalden kurulum:
 
 ```sh
-sudo apt install ./G-SMail-1.2.99-linux-amd64.deb
+sudo apt install ./G-SMail-1.2.112-linux-amd64.deb
 ```
 
 Uygulamanın kendisini `sudo` veya root olarak çalıştırmayın.
 
 ### Taşınabilir klasör
 
-`G-SMail-1.2.99-linux-x64.tar.gz` arşivini tamamen çıkarın. `G-SMail` klasöründeki `Baslat.sh` dosyasını çalıştırın. Bu paket sistem bağımlılıklarını kurmaz; bir sorunla karşılaşırsanız DEB paketini tercih edin.
+`G-SMail-1.2.112-linux-x64.tar.gz` arşivini tamamen çıkarın. `G-SMail` klasöründeki `Baslat.sh` dosyasını çalıştırın. Bu paket sistem bağımlılıklarını kurmaz; bir sorunla karşılaşırsanız DEB paketini tercih edin.
 
 ### Hesap bilgilerinin saklanması
 
